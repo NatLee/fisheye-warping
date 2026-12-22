@@ -83,7 +83,7 @@ def test_rewarp_panorama_with_loaded_meshes_only(fisheye_img, panorama_img, tmp_
     builder.build_rewarp_mesh(save_path=rewarp_mesh)
     expected = builder.run_rewarp_with_mesh(panorama_img, save_path=None)
 
-    # No fisheye image needed once both meshes exist (README "next time" example)
+    # No fisheye image needed once both meshes exist (docs/usage.md, "Next time" example)
     frd = FisheyeWarping(None)
     frd.load_dewarp_mesh(mesh_path=dewarp_mesh)
     frd.load_rewarp_mesh(mesh_path=rewarp_mesh)

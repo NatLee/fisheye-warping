@@ -1,4 +1,4 @@
-"""Check the formulas in the README ("The maths") against what the package really does.
+"""Check the formulas in docs/how-it-works.md ("The maths") against what the package really does.
 
 The images used here hold their own coordinates: every pixel of the fisheye test image stores
 its (x, y), every pixel of the panorama its (u, v). After warping, each output pixel tells where
